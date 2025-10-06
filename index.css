@@ -1,0 +1,263 @@
+@import url('https://fonts.googleapis.com/css2?family=Diplomata&display=swap');
+@import url('https://db.onlinewebfonts.com/c/2ad8f6753541e01f2f529ad1afb5279e?family=Caslon+Italian+Contra+Web+Regular');
+*{
+    padding: 0;
+    margin: 0;
+    border: 0;
+}
+.per img{height:160px;padding-bottom:10px;}
+.top{
+    width: 1680px;
+    height: 80px;
+    margin:  auto;
+    background-color: white;
+}
+.topleft{
+    width: 840px;
+    height: 80px;
+    float: left;
+    padding: 0px 0;
+  
+}
+.topright{
+    width: 840px;
+    height: 80px;
+    float: right;
+    padding-bottom:20px;
+    text-align: right;
+}
+.topleft p,.topright p{
+    line-height: 14px;
+    font-size: 16px;
+    font-weight: bold;
+  padding:5px;
+    color: #f4478c;
+}
+.xie{
+    width: 1680px;
+    height: 40px;
+  position:absolute;
+  top:9.5%;
+    margin: 0 auto;
+    background: url(https://cdn.glitch.com/020955ab-0bf4-4a6c-b286-5f8769ded362%2Fxie.png?v=1611901030552) repeat-x;
+}
+.per{
+    margin: 0 auto;
+    width: 1680px;
+    height: 140px;
+    overflow: hidden;
+    background-color: black;
+}
+.header{
+    width: 1680px;
+    height: 350px;
+    margin: 0 auto;
+
+    background: url(https://cdn.glitch.com/020955ab-0bf4-4a6c-b286-5f8769ded362%2Fxie.png?v=1611895427335) bottom repeat-x #02F90A;
+    background-color: #02F90A;
+}
+.headerleft{
+    width: 840px;
+    height: 150px;
+    float: left;
+    padding: 0 20px;
+}
+.headerright{
+    width: 840px;
+    height: 80px;
+  position:absolute;
+  top:27%;right:-8%;
+    float: right;
+    text-align: right;
+  
+}
+.headertop{
+    width: 1000px;
+    height: 50px;
+    padding: 60px 0 0 0;
+}
+.headertop p{
+    line-height: 50px;
+    font-size: 155px;
+    font-family: 'Diplomata', cursive;
+}
+.headerbom{
+    width: 400px;
+    height: 40px;
+    padding: 50px 0 0 0;
+}
+.headerbom p{
+    line-height: 50px;
+    font-size: 50px;
+    font-family: 'Diplomata', cursive;
+}
+.headertopa{
+  text-aligh:right;
+    width: 700px;padding: 60px 0 0 0;
+}
+.headertopa p{
+    line-height: 35px;
+    font-size: 90px;
+    font-family: 'Diplomata', cursive;
+  text-align: right;
+}
+.headerboma{
+    width: 700px;
+    height: 50px;    padding: 50px 0 0 0;
+
+}
+.headerboma p{
+    line-height: 35px;
+    font-size: 90px;
+    font-family: 'Diplomata', cursive;
+}
+.white{
+    color: white;
+}
+.inner{
+    width: 1680px;
+    height: 520px;
+    margin: 0 auto;
+    background-color: black;
+}
+.ww{
+    height: 115px;
+}
+.ww img{
+    height: 120px;
+}
+.innermid{
+    height: 130px;
+}
+.midleft{
+    width: 450px;
+    height: 100px;
+    float: left;
+    padding-left:0px;
+    
+}
+.midright{
+    width: 500px;
+    height: 120px;
+    float: right;
+    padding-right:120px;
+    text-align: right;
+}
+.midtop{
+    height: 70px;
+}
+.midtop p{
+    font-size: 120px;
+    font-weight: bold;
+    line-height: 70px;
+    color: #fff;
+    font-family: 'Diplomata', cursive;
+    letter-spacing: 1px;
+}
+.midbom{
+    height: 30px;
+}
+.midbom p{
+    font-size: 25px;
+    font-weight: bold;
+    line-height: 40px;
+    color: #fff;
+    font-family: 'Diplomata', cursive;
+}
+.midtopa{
+    height: 30px;
+}
+.midtopa p{
+    font-size: 40px;
+    font-weight: bold;
+    line-height: 40px;
+  padding-right: 0px;
+    color: #fff;
+    font-family: 'Diplomata', cursive;
+}
+.midboma{
+    height: 70px;
+}
+.midboma p{
+  text-align:right;
+    font-size: 80px;
+    font-weight: bold;
+    line-height: 70px;
+    color: #fff;
+    font-family: 'Diplomata', cursive;
+}
+.innnerbom{
+    width: 1600px;
+    margin: 20px auto;
+    padding: 4px 10px;
+    border: 2px solid #fff;
+}
+.innnerbom p{
+    line-height: 20px;
+    font-size: 15px;
+    color: #fff;
+  font-family:Helvetica, cursive;
+}
+.bom{
+    width: 1680px;
+    height: 1700px;
+    margin: 0 auto;
+    background: url(https://cdn.glitch.com/020955ab-0bf4-4a6c-b286-5f8769ded362%2Fxie.png?v=1611901030552) top repeat-x;
+}
+.bom:hover{
+    background-color: #02F90A;
+    background: url(https://cdn.glitch.com/020955ab-0bf4-4a6c-b286-5f8769ded362%2Fxie.png?v=1611901030552) top repeat-x #02F90A;
+}
+.boma{
+    width: 280px;
+    height: 280px;
+    float: left;
+    padding-left: 250px;
+    padding-top: 50px;
+}
+.bomb{
+    width: 280px;
+    height: 280px;
+    float: right;
+    padding-right: 450px;
+    padding-top: 50px;
+  opacity: 0.8;
+}
+.bom img{
+    width: 500px;
+    height: 500px;
+}
+.footer{
+    width: 1680px;
+    height:10px;
+    margin: 0 auto;
+}
+.footer img{ 
+  top:380%;
+height:100px;
+width:1680px;}
+
+.circle{
+    width: 100%;
+    height: 200px;
+    position: absolute;
+    top:300px;
+ left:-9.5%;
+    z-index: 10;
+}
+.circleinner{
+    width: 200px;
+    height: 200px;
+    margin: 0 auto;
+}
+.circleinner img{
+    width: 550px;
+    height: 550px;
+    opacity: 0.8;
+    animation: cir 5s linear infinite;
+}
+@keyframes cir
+{
+    from { -webkit-transform: rotate(0deg);}
+    to { -webkit-transform: rotate(360deg);}
+}
